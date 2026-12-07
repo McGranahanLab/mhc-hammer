@@ -61,7 +61,7 @@ cd "$bin_dir"
 
 # Install bowtie2
 echo "Installing bowtie2 (2.5.1)"
-$singularity_command wget https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.5.1/bowtie2-2.5.1-linux-x86_64.zip && \
+$singularity_command wget https://github.com/BenLangmead/bowtie2/releases/download/v2.5.1/bowtie2-2.5.1-linux-x86_64.zip && \
     $singularity_command unzip bowtie2-2.5.1-linux-x86_64.zip && \
     rm bowtie2-2.5.1-linux-x86_64.zip && \
     mv bowtie2-2.5.1-linux-x86_64 bowtie2
