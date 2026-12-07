@@ -17,7 +17,7 @@ This singularity container contains the tools needed to create the MHC Hammer re
 ```bash
 mkdir -p ${project_dir}/singularity_images
 cd ${project_dir}/singularity_images
-singularity pull --arch amd64 library://tpjones15/default/mhc_hammer_preprocessing:latest
+singularity pull mhc_hammer_preprocessing_latest.sif oras://ghcr.io/mcgranahanlab/mhc-hammer/mhc_hammer_preprocessing:1.0
 mhc_hammer_preprocessing_sif="${project_dir}/singularity_images/mhc_hammer_preprocessing_latest.sif"
 ```
 

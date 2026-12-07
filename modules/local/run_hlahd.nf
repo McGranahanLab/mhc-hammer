@@ -1,7 +1,7 @@
 process HLAHD_LOCAL { 
     tag "${meta.patient_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_low'
     label 'error_retry'

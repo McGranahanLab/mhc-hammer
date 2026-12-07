@@ -3,7 +3,7 @@ process DETECT_ALT_SPLICING {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -52,7 +52,7 @@ process TUMOUR_NORMAL_ALT_SPLICING_ENRICHMENT {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 

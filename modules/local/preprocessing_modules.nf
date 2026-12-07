@@ -2,7 +2,7 @@ process FLAGSTAT {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
     
@@ -43,7 +43,7 @@ process SUBSET_BAMS {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_low'
     
@@ -84,7 +84,7 @@ process GENERATE_HLA_FQS {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
