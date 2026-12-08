@@ -2,7 +2,7 @@ process DETECT_HLA_REPRESSION {
     
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -128,7 +128,7 @@ process DETECT_HLA_REPRESSION {
 process GET_HLA_ALLELIC_IMBALANCE {
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -341,7 +341,7 @@ process GET_HLA_ALLELIC_IMBALANCE {
 process GET_HLA_ALLELE_EXPRESSION {
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 

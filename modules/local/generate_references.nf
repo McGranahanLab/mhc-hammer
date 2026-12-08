@@ -1,7 +1,7 @@
 process GENERATE_REFERENCES {
     tag "${patient_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 

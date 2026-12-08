@@ -1,6 +1,6 @@
 process CREATE_MHC_HAMMER_TABLE {
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -48,7 +48,7 @@ process CREATE_MHC_HAMMER_TABLE {
 
 process CREATE_MOSDEPTH_COHORT_TABLE {
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -83,7 +83,7 @@ process CREATE_MOSDEPTH_COHORT_TABLE {
 
 process CREATE_LIBRARY_SIZE_TABLE {
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -123,7 +123,7 @@ process CREATE_LIBRARY_SIZE_TABLE {
 
 process CREATE_TUMOUR_NORMAL_SPLICING_COHORT_TABLE {
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -158,7 +158,7 @@ process CREATE_TUMOUR_NORMAL_SPLICING_COHORT_TABLE {
 
 process CREATE_KNOWN_SPLICING_COHORT_TABLE {
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -193,7 +193,7 @@ process CREATE_KNOWN_SPLICING_COHORT_TABLE {
 
 process CREATE_NOVEL_SPLICING_COHORT_TABLE {
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 

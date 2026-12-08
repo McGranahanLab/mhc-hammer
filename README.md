@@ -101,7 +101,7 @@ The steps are as follows:
    To download the mhc_hammer_preprocessing_latest.sif container:
    ```bash
    cd ${project_dir}/singularity_images
-   singularity pull --arch amd64 library://tpjones15/default/mhc_hammer_preprocessing:latest
+   singularity pull mhc_hammer_preprocessing_latest.sif oras://ghcr.io/mcgranahanlab/mhc-hammer/mhc_hammer_preprocessing:1.0
    mhc_hammer_preprocessing_sif="${project_dir}/singularity_images/mhc_hammer_preprocessing_latest.sif"
    ```
 
@@ -174,8 +174,8 @@ An example of the file format can be found here: https://github.com/McGranahanLa
 ### 6. Download Novoalign
 MHC Hammer uses Novoalign to align putative HLA reads. Novoalign must be downloaded by the user and installed locally in order to run MHC Hammer. 
 The steps to do this are as follows:
-1. Go to the [Novocraft website](https://www.novocraft.com/support/download/)
-2. Download the desired version (V3.09.04 was used in the manuscript) - also note that only versions V3 and earlier are available for users without a lisence. Users with a license can download later versions and make use of multi-threading when aligning reads. For more information on which version is applicable to users, please read the licensing information within the [downloads page](https://www.novocraft.com/support/download/).
+1. Go to the [Novocraft website](https://novocraft.com)
+2. Download the desired version (V3.09.04 was used in the manuscript) - also note that only versions V3 and earlier are available for users without a license. Users with a license can download later versions and make use of multi-threading when aligning reads. For more information on which version is applicable to users, please read the licensing information within the [downloads page](https://novocraft.com/download/).
 3. Move the downloaded novocraft.version.tar.gz file into the bin directory.
 ```bash
    mv /path/to/novocraft.version.tar.gz ${project_dir}/bin/
@@ -183,7 +183,7 @@ The steps to do this are as follows:
 4. Download the mhc_hammer_preprocessing_latest.sif container:
    ```bash
    cd ${project_dir}/singularity_images
-   singularity pull --arch amd64 library://tpjones15/default/mhc_hammer_preprocessing:latest
+   singularity pull mhc_hammer_preprocessing_latest.sif oras://ghcr.io/mcgranahanlab/mhc-hammer/mhc_hammer_preprocessing:1.0
    mhc_hammer_preprocessing_sif="${project_dir}/singularity_images/mhc_hammer_preprocessing_latest.sif"
    cd ${project_dir}
    ```

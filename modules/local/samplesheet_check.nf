@@ -4,7 +4,7 @@ process SAMPLESHEET_CHECK {
     executor 'local' 
     memory 100.MB
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     input:
     path samplesheet
@@ -37,7 +37,7 @@ process SAMPLESHEET_CHECK {
 process CHECK_HLA_TYPE_INPUT {
     tag "CHECK_HLA_TYPE_INPUT"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 

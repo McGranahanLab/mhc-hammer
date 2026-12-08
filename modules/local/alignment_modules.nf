@@ -1,7 +1,7 @@
 process NOVOALIGN {
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
     label 'process_long'
@@ -60,7 +60,7 @@ process NOVOALIGN {
 process MAKE_HLA_ALLELE_BAMS {
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
@@ -161,7 +161,7 @@ process STAR_ALIGN_FIRST_PASS {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_low'
     label 'process_long'
@@ -270,7 +270,7 @@ process STAR_ALIGN_FIRST_PASS {
 
 process GENERATE_ALL_SPLICE_TABLE {
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
     label 'error_retry'
@@ -291,7 +291,7 @@ process ALT_SPLICE_KMER {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
     label 'error_retry'
@@ -333,7 +333,7 @@ process STAR_ALIGN_SECOND_PASS {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_low'
     label 'process_long'
@@ -404,7 +404,7 @@ process MOSDEPTH {
 
     tag "${meta.sample_id}"
 
-    container "library://tpjones15/mhchammer/mhchammer_core:latest"
+    container "oras://ghcr.io/mcgranahanlab/mhc-hammer/mhchammer_core:1.0"
 
     label 'process_single'
 
